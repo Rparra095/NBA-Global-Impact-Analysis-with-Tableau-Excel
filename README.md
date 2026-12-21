@@ -4,7 +4,7 @@
 
 We analyzed 27 NBA seasons in Excel and Tableau. The dataset records **9 international players in 1996–97** and **126 in 2022–23**, with a peak of **133 in 2021–22**. Canada had the most distinct international player names across the full period.
 
-**Team:** Alberto Montilla and Rick Parra · Miami Dade College · April 2026
+Miami Dade College · April 2026
 
 ![International player counts by season and the five most represented country labels](visualizations/international-players.png)
 
