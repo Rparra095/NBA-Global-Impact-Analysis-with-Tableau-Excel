@@ -2,7 +2,7 @@
 
 **How has international representation in the NBA changed, and which countries contributed the most players?**
 
-We analyzed 27 NBA seasons in Excel and Tableau. The dataset records **9 international players in 1996–97** and **126 in 2022–23**, with a peak of **133 in 2021–22**. Canada had the most distinct international player names across the full period.
+I analyzed 27 NBA seasons in Excel and Tableau. The dataset records **9 international players in 1996–97** and **126 in 2022–23**, with a peak of **133 in 2021–22**. Canada had the most distinct international player names across the full period.
 
 Miami Dade College · April 2026
 
@@ -19,9 +19,9 @@ Miami Dade College · April 2026
 
 ## How we analyzed the data
 
-**Excel.** We started with 12,844 player-season records from [NBA Players Data on Kaggle](https://www.kaggle.com/datasets/justinas/nba-players-data). We renamed columns, converted height and weight to inches and pounds, and kept 18 fields in the final table.
+**Excel.** I started with 12,844 player-season records from [NBA Players Data on Kaggle](https://www.kaggle.com/datasets/justinas/nba-players-data). I renamed columns, converted height and weight to inches and pounds, and kept 18 fields in the final table.
 
-**Tableau.** We created a calculated field to classify players by country and used distinct player counts to avoid counting a returning player multiple times in the overall total. We built two dashboards to explore geography, draft history, career length, and performance. A parameter lets viewers switch between points, rebounds, and assists per game.
+**Tableau.** I created a calculated field to classify players by country and used distinct player counts to avoid counting a returning player multiple times in the overall total. I built two dashboards to explore geography, draft history, career length, and performance. A parameter lets viewers switch between points, rebounds, and assists per game.
 
 ## Explore the project
 
